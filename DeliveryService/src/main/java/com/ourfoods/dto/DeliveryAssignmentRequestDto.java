@@ -1,0 +1,22 @@
+package com.ourfoods.dto;
+
+import java.time.LocalTime;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class DeliveryAssignmentRequestDto {
+	
+    private String status;
+    
+    private LocalTime assignedTime;
+    
+    private long orderId;
+    
+    private long deliveryPersonId;
+	
+}
